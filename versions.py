@@ -5,21 +5,21 @@ CLIPS = 'clips60'
 OUT = 'clips60_versions'
 os.makedirs(OUT, exist_ok=True)
 
-def t(s):
-    h, m, sec = s.split(':')
-    return int(h) * 3600 + int(m) * 60 + float(sec)
+win = {}
+for r in csv.DictReader(open('windows.csv')):
+    win[r['narration_id']] = (float(r['action_start_in_clip']), float(r['action_end_in_clip']))
 
 def make(r):
     nid = r['narration_id']
     src = os.path.join(CLIPS, nid + '.mp4')
     if not os.path.exists(src):
         return (nid, 'SOURCE MISSING')
-    dur = t(r['stop_timestamp']) - t(r['start_timestamp'])
-    end = 5 + dur
+    a_start, a_end = win[nid]
     jobs = [
-        ('muted', ['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-c:v', 'copy', '-an', os.path.join(OUT, nid + '_muted.mp4')]),
-        ('blackout', ['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-vf', f"drawbox=x=0:y=0:w=iw:h=ih:color=black:t=fill:enable='between(t,5,{end:.2f})'", '-c:a', 'copy', os.path.join(OUT, nid + '_blackout.mp4')]),
+        ('muted', ['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-c:v', 'copy', '-af', 'volume=0', '-c:a', 'aac', os.path.join(OUT, nid + '_muted.mp4')]),
+        ('blackout', ['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-vf', f"drawbox=x=0:y=0:w=iw:h=ih:color=black:t=fill:enable='between(t,{a_start:.2f},{a_end:.2f})'", '-c:a', 'copy', os.path.join(OUT, nid + '_blackout.mp4')]),
         ('shift3', ['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-c:v', 'copy', '-af', 'adelay=3000|3000', '-c:a', 'aac', os.path.join(OUT, nid + '_shift3.mp4')]),
+        ('soundonly', ['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-vf', 'drawbox=x=0:y=0:w=iw:h=ih:color=black:t=fill', '-c:a', 'copy', os.path.join(OUT, nid + '_soundonly.mp4')]),
     ]
     done = []
     for name, cmd in jobs:

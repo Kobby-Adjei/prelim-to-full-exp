@@ -29,7 +29,7 @@ The result is 60 clips covering 60 different actions across 22 different people,
 
 ### The cuts
 
-`cut.py` cuts each picked moment straight from the dataset files hosted by the University of Bristol, asking the server for only the seconds needed. Each clip holds 5 seconds before the action starts, the whole action, and 4 seconds after it ends. The extra room protects the action from being sliced by a slightly early or late human label, and it gives the model the lead-up and the settle to judge against.
+`cut.py` cuts each picked moment straight from the dataset files hosted by the University of Bristol, asking the server for only the seconds needed. Each clip holds a lead-in before the action, the whole action, and 4 seconds after it ends. The lead-in varies from 3 to 8 seconds, set by a fixed rule from the clip's ID, so the action does not start at the same second in every clip. The exact window of every clip is recorded in windows.csv. The extra room protects the action from being sliced by a slightly early or late human label, and it gives the model the lead-up and the settle to judge against.
 
 Each video's true address is read from the dataset's own file map (`md5.csv` in the official epic-kitchens-download-scripts repo). Older videos and newer videos sit under different roots and path shapes; the map settles which.
 
@@ -37,10 +37,11 @@ Each video's true address is read from the dataset's own file map (`md5.csv` in 
 
 `versions.py` and `blur.py` make four changed copies of every clip:
 
-- **muted**: the sound is removed. If the answers do not change, the sound was never part of them.
+- **muted**: the sound is replaced by a silent track. If the answers do not change, the sound was never part of them.
 - **blackout**: the picture is covered in black during the action only, sound untouched.
 - **shift3**: the sound is pushed 3 seconds late, so it no longer lines up with the picture.
 - **blur**: the picture is heavily blurred, sound untouched. This version follows a suggestion from Dr. Andrew Ross, to test how much of the answer depends on fine visual detail.
+- **soundonly**: the picture is covered in black for the whole clip, sound untouched. Whatever a model can name here, it got from listening.
 
 ## How to rerun Stage 1
 
@@ -57,4 +58,4 @@ Every script skips work that is already done, so an interrupted run can simply b
 
 ## Status
 
-Stage 1 is complete: 60 clips cut, four changed versions of each in progress on the same rule set. Stage 2, the model runs, comes next.
+Stage 1 is complete: 60 clips cut, and five changed versions of each, 300 files in total. The Stage 2 questions, settings, and scoring rules are frozen in questions.md. The model runs come next.

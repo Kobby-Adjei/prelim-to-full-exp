@@ -1,0 +1,61 @@
+narration_id,true_question,false_question,false_kind
+P31_06_5,Is the person picking up silverware?,Is the person scooping up soup from saucepan into mug?,easy
+P07_03_12,Is the person draining berries?,Is the person arranging bell peppers in bowl?,easy
+P31_01_26,Is the person opening the cheese?,Is the person sprinkling the cheese?,hard
+P28_104_58,Is the person turning on toaster?,Is the person spreading oil in pan?,easy
+P24_02_118,Is the person compressing meat?,Is the person checking meat?,hard
+P04_117_48,Is the person cutting crust of bread?,Is the person tapping spoon?,easy
+P30_04_89,Is the person drying mug?,Is the person putting down plate?,easy
+P03_119_169,Is the person washing clip top jar seal?,Is the person turning down hob?,easy
+P26_04_23,Is the person putting down plate?,Is the person rolling dough?,easy
+P04_02_147,Is the person removing carrot from knife?,Is the person tossing carrot from knife?,hard
+P21_03_26,Is the person closing the cheese pack?,Is the person reading the cheese pack?,hard
+P04_11_21,Is the person stirring pan?,Is the person moving pan?,hard
+P26_107_24,Is the person tasting pasta?,Is the person folding cereal bar?,easy
+P05_06_34,Is the person pouring milk into cup?,Is the person waiting for kettle?,easy
+P04_109_177,Is the person tossing carrot and cucumber?,Is the person removing carrot and cucumber?,hard
+P06_101_157,Is the person scraping pepper into pan?,Is the person arranging pepper into pan?,hard
+P10_02_75,Is the person shaking the pots?,Is the person switching the pots?,hard
+P02_116_19,Is the person putting pie in tupperware?,Is the person unfolding cloth?,easy
+P30_05_593,Is the person skinning carrot?,Is the person removing carrot?,hard
+P30_03_3,Is the person filling kettle?,Is the person waiting for kettle?,hard
+P05_08_47,Is the person spreading oil in pan?,Is the person pouring milk into cup?,easy
+P12_105_42,Is the person scooping up soup from saucepan into mug?,Is the person putting pie in tupperware?,easy
+P06_113_110,Is the person emptying bottle?,Is the person switching it up?,easy
+P30_05_633,Is the person moving pan?,Is the person stirring pan?,hard
+P25_107_360,Is the person adjusting aubergines?,Is the person flipping aubergines?,hard
+P02_108_223,Is the person wearing gloves?,Is the person emptying bottle?,easy
+P02_09_96,Is the person waiting for kettle?,Is the person filling kettle?,hard
+P22_109_185,Is the person spraying degreaser?,Is the person squeezing dough?,easy
+P11_04_78,Is the person sharpening?,Is the person scraping pepper into pan?,easy
+P22_11_90,Is the person grinding coffee?,Is the person hanging cloth?,easy
+P24_02_107,Is the person checking meat?,Is the person compressing meat?,hard
+P08_03_10,Is the person arranging bell peppers in bowl?,Is the person scraping bell peppers in bowl?,hard
+P12_101_193,Is the person breaking mince meat apart using hands?,Is the person dividing the mince meat apart using hands?,hard
+P06_03_58,Is the person plugging in kettle?,Is the person filling kettle?,hard
+P10_02_148,Is the person twisting the clothes to remove water?,Is the person spraying degreaser?,easy
+P06_109_4,Is the person turning pizza?,Is the person shaking the pots?,easy
+P02_112_176,Is the person squeezing dough?,Is the person rolling dough?,hard
+P21_01_41,Is the person adding extra cooking time 40 more seconds?,Is the person sprinkling cheese onto plate?,easy
+P22_117_137,Is the person searching for peeler?,Is the person skinning carrot?,easy
+P25_107_384,Is the person flipping aubergine?,Is the person adjusting aubergine?,hard
+P19_04_48,Is the person heating water?,Is the person drinking water?,hard
+P05_03_122,Is the person turning off hob?,Is the person turning down hob?,hard
+P29_03_271,Is the person scouring tin?,Is the person covering the tin?,hard
+P13_10_20,Is the person covering tomato can?,Is the person scouring the tomato can?,hard
+P03_05_48,Is the person tapping spoon?,Is the person moving pan?,easy
+P01_09_519,Is the person rolling dough?,Is the person squeezing dough?,hard
+P01_06_117,Is the person hanging cloth?,Is the person unfolding cloth?,hard
+P10_01_28,Is the person switching it up?,Is the person searching for peeler?,easy
+P22_110_187,Is the person unfolding cloth?,Is the person hanging cloth?,hard
+P08_21_152,Is the person choosing eggs?,Is the person tossing carrot and cucumber?,easy
+P01_08_1,Is the person folding cereal bar?,Is the person adjusting aubergines?,easy
+P25_104_216,Is the person turning down hob?,Is the person turning off hob?,hard
+P28_06_10,Is the person reading parsley package?,Is the person closing the parsley package?,hard
+P01_04_28,Is the person drinking water?,Is the person heating water?,hard
+P11_104_172,Is the person dropping jar lid?,Is the person plugging in kettle?,easy
+P26_21_42,Is the person setting flame?,Is the person turning off flame?,hard
+P03_113_54,Is the person sprinkling cheese onto plate?,Is the person opening cheese onto plate?,hard
+P10_01_22,Is the person switching the position of pots?,Is the person shaking the pots?,hard
+P29_04_55,Is the person stopping video?,Is the person turning off hob?,easy
+P12_02_91,Is the person dividing minced meats?,Is the person compressing minced meats?,hard
